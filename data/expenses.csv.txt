@@ -1,0 +1,9 @@
+Date,Category,Amount
+2026-05-01,Food,250
+2026-05-01,Transport,120
+2026-05-02,Shopping,1500
+2026-05-03,Food,300
+2026-05-03,Entertainment,700
+2026-05-04,Bills,2500
+2026-05-05,Transport,100
+2026-05-05,Food,450
