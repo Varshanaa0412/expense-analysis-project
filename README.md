@@ -37,5 +37,3 @@ This project analyzes personal or business expense data using Python to identify
    pip install -r requirements.txt
    ```
 3. Open the notebook and run all cells.
-
-**Varshanaa B**
